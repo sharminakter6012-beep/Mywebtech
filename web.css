@@ -1,0 +1,141 @@
+body{
+
+    margin:0;
+
+    padding:0;
+
+    font-family:Arial, sans-serif;
+
+    background:#24a46d;
+
+}
+ 
+h2{
+
+    text-align:center;
+
+    color:#286cb1;
+
+    margin-top:30px;
+    background-color: #fff;
+
+}
+ 
+form{
+
+    width:450px;
+
+    margin:30px auto;
+
+    padding:20px;
+
+    background:#fff;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
+ 
+label{
+
+    font-weight:bold;
+
+    color:#333;
+
+}
+ 
+input[type="text"],
+
+input[type="email"],
+
+input[type="password"],
+
+input[type="tel"],
+
+input[type="date"],
+
+select,
+
+textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-top:5px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+    box-sizing:border-box;
+
+    font-size:15px;
+
+}
+ 
+textarea{
+
+    resize:vertical;
+
+}
+ 
+input[type="radio"],
+
+input[type="checkbox"]{
+
+    margin-right:5px;
+
+}
+ 
+input[type="file"]{
+
+    margin-bottom:15px;
+
+}
+ 
+input[type="submit"],
+
+input[type="reset"]{
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:5px;
+
+    background:#007BFF;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+}
+ 
+input[type="reset"]{
+
+    background:#6c757d;
+
+    margin-left:10px;
+
+}
+ 
+input[type="submit"]:hover{
+
+    background:#0056b3;
+
+}
+ 
+input[type="reset"]:hover{
+
+    background:#5a6268;
+
+}
+ 

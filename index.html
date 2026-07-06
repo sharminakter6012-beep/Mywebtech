@@ -1,112 +1,78 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My College Website</title>
-    <link rel="stylesheet" href="myweb.css">
+<title>Student Registration Form</title>
+<link rel="stylesheet" href="web.css">
 </head>
  
 <body>
  
-   
-    <header>
-        <h1>KGSC College</h1>
+<h2>Student Registration Form</h2>
+<form>
  
-        <nav>
-            <a href="#">Home</a> |
-            <a href="#">About</a> |
-            <a href="#">Courses</a> |
-            <a href="#">Admissions</a> |
-            <a href="#">Contact</a>
-        </nav>
-    </header>
+<label>Full Name:</label>
+<br>
+<input type="text" id="NAME" name="fullname" placeholder="Enter your name" >
+<br><br>
+<label>Student id:</label>
+<br>
+<input type="number" id="" name="number" placeholder="Enter your ID" >
+<br><br>
  
-    <hr>
+<label>Email:</label>
+<br>
+<input type="email"  id="email" name="email" placeholder="Enter your email">
+<br><br>
  
-     
-    <section>
-        <h2>Welcome to  KGSC College</h2>
+<label>Password:</label>
+<br>
+<input type="password" id="Password" name="password">
+<br><br>
  
-        <p>
-            Welcome to  kgsc College. We provide quality education,
-            experienced teachers, and modern learning facilities.
-        </p>
+<label>Phone Number:</label>
+<br>
+<input type="tel"id="PHONE" name="phone">
+<br><br>
  
-        <button>Apply Now</button>
-    </section>
+<label>Date of Birth:</label>
+<br>
+<input type="date"id="DOB" name="dob">
+<br><br>
+  <label>Gender:</label>
+  <br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+<br><br>
  
-    <hr>
+<label>Department:</label><br>
+<select name="department">
+<option>CSE</option>
+<option>EEE</option>
+<option>BBA</option>
+<option>English</option>
+<option>Architecture</option>
+</select>
+<br><br>
  
-     <section>
+<label>Skills:</label><br>
+<input type="checkbox" name="skill" value="HTML"> HTML
+<input type="checkbox" name="skill" value="CSS"> CSS
+<input type="checkbox" name="skill" value="JavaScript"> JavaScript
+<input type="checkbox" name="skill" value="Python"> Python
+<br><br>
  
-        <h2>Our Courses</h2>
+<label>Address:</label><br>
+<textarea rows="4" cols="30" name="address"></textarea>
+<br><br>
+<label>Upload Photo:</label><br>
+<input type="file" name="photo">
+<br><br>
  
-        <div>
-            <h3>Computer Science New </h3>
-            <p>Learn programming, software development, and networking.</p>
-        </div>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
  
-        <div>
-            <h3>Business Administration</h3>
-            <p>Learn management, finance, and marketing.</p>
-        </div>
- 
-        <div>
-            <h3>Electrical Engineering</h3>
-            <p>Study electronics, circuits, and power systems.</p>
-        </div>
- 
-    </section>
- 
-    <hr>
- 
-     
-    <section>
- 
-        <h2>Notice Board</h2>
- 
-        <div>
-            <p>Admission is now open.</p>
-            <p>Mid-term exams will start next month.</p>
-            <p>Library remains open until 7 PM.</p>
-            <p>Scholarship applications are available.</p>
-            <p>Semester fees must be paid before the deadline.</p>
-            <p>Sports Week registration has begun</p>
-           
-        </div>
- 
-    </section>
- 
-    <hr>
-    <section>
- 
-        <h2>Our Campus</h2>
- 
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhlM0uPRlJ7wgArjceMbYmUxGBO47R2x0XRpL3Ol_5Pw&s=10 " alt="Campus Image" width="400" height="300">
- 
-        <div>
-            <h3>Campus Information</h3>
-            <p>
-                Our campus has modern classrooms, computer labs,
-                library, playground, and cafeteria.
-            </p>
-        </div>
- 
-    </section>
- 
-    <hr>
- 
-     <button>Contact Us</button>
- 
-    <hr>
-    <footer>
- 
-        <h3>KGSCCollege</h3>
- 
-        <p>Email: info@kgsccollege.edu</p>
- 
-        <p>Phone: +880147876678</p>
- 
-    </footer>
+</form>
  
 </body>
 </html>
